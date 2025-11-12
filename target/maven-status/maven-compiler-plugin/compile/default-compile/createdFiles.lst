@@ -1,0 +1,13 @@
+com\finan\orcamento\service\ICMSOrcamento\IcmsSP.class
+com\finan\orcamento\service\OrcamentoService.class
+com\finan\orcamento\model\OrcamentoModel.class
+com\finan\orcamento\service\ICMSOrcamento\IcmsStrategy.class
+com\finan\orcamento\controller\UsuarioController.class
+com\finan\orcamento\service\ICMSOrcamento\IcmsRJ.class
+com\finan\orcamento\service\ICMSOrcamento\IcmsMG.class
+com\finan\orcamento\service\UsuarioService.class
+com\finan\orcamento\model\enums\IcmsEstados.class
+com\finan\orcamento\controller\OrcamentoController.class
+com\finan\orcamento\repositories\UsuarioRepository.class
+com\finan\orcamento\model\UsuarioModel.class
+com\finan\orcamento\repositories\OrcamentoRepository.class
